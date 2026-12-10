@@ -1,0 +1,8 @@
+[project]
+name = "autorunamuse"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "pyperclip>=1.11.0",
+    "pywinauto>=0.6.9",
+]

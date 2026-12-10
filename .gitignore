@@ -1,0 +1,33 @@
+# Local Python environment and caches
+/.venv/
+__pycache__/
+*.py[cod]
+/.pytest_cache/
+/.mypy_cache/
+/.ruff_cache/
+/build/
+/dist/
+*.egg-info/
+
+# Use the tracked *.example.* files as templates.
+/config.ini
+/TestModels.txt
+/TestPrompts.txt
+/TestModels.ori.txt
+/.env
+/.env.*
+/AllLoadedModels.txt
+
+# Local runs, diagnostics, and working material.
+/outputs/
+/history/
+/AmuseUIInspector.py
+/Amuse_v*_UI_Dump*.txt
+/*.tws
+/*.log
+/AutoRun_log*.txt
+/_backup/
+/_debugging/
+/_TestPromptsModels/
+/doc/
+/[0-9][0-9]-[0-9][0-9]-[0-9][0-9]_AutoRun*.md

@@ -1,0 +1,23 @@
+# Copy this file to TestModels.txt. Use one installed model per line.
+# Blank lines and lines beginning with # or ; are ignored.
+# Formats:
+#   Model name
+#   Model name | key=value; key=value
+#   Model name | Backend | key=value; key=value
+# Use model and backend names as shown in Amuse.
+DreamShaper XL Lightning
+
+# Optional settings. Unspecified steps and guidance keep the model defaults.
+# steps: 1-100. guidance: 1.0-20.0.
+# memory and upscaler inherit config.ini unless overridden. Use an option offered
+# for the selected model, or use upscaler=none to disable upscaling.
+# negative_prompt=inherit uses config.ini (also the default).
+# negative_prompt=none skips entering negative text; it does not clear the field.
+# To replace the global negative prompt, put custom text after negative_prompt=.
+# Resolution and seed belong in TestPrompts.txt or config.ini, not here.
+
+# Examples: uncomment one model entry at a time to try a variant.
+# DreamShaper XL Lightning | steps=6; guidance=2.0; upscaler=none
+# DreamShaper XL Lightning | StableDiffusionCpp | steps=6; guidance=2.0
+# Z-Image Turbo | memory=14GB Q8_0; negative_prompt=none
+# Z-Image Turbo | memory=12GB Q4_0; negative_prompt=none

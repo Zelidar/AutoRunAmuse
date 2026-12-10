@@ -1,0 +1,4 @@
+# One positive prompt per line. Lines starting with # or ; are ignored.
+On a white shelf, exactly three objects from left to right: a red cube, a blue glass sphere, and a yellow mug with its handle pointing right. Nothing else.
+# Example of a per-prompt resolution and seed:
+# res=1024x768; seed=42 | Straight-on photograph of a railway sign reading "THUN" and "PLATFORM 4".
